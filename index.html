@@ -4,539 +4,391 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Erick Medina | Portafolio Científico - Psicólogo Investigador</title>
-    <meta name="description" content="Portafolio científico de Erick Medina. Doctorando en Psicología (UNAM). Especializado en investigación, terapia conductual y psicogerontología.">
+    <title>Erick Medina · Psicología y gerontología conductual</title>
+    <meta name="description" content="Erick Medina, estudiante de doctorado en Psicología y Salud (UNAM). Activación conductual, cuidadores de personas mayores, revisiones sistemáticas y metaanálisis.">
+    <link rel="canonical" href="https://erickmiaw.github.io/portafolio-cientifico/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
-    <!-- Google Fonts -->
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:title" content="Erick Medina · Psicología y gerontología conductual">
+    <meta property="og:description" content="Programas conductuales que los cuidadores aplican con personas mayores. Doctorado en Psicología y Salud, UNAM.">
+    <meta property="og:url" content="https://erickmiaw.github.io/portafolio-cientifico/">
+    <meta property="og:image" content="https://erickmiaw.github.io/portafolio-cientifico/img/og-erick-medina.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Erick Medina en un congreso sobre biomarcadores del envejecimiento">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@erick_miaw">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Open+Sans:wght@300;400;600&display=swap"
-        rel="stylesheet">
-
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Custom CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <nav class="navbar">
-        <div class="nav-content">
-            <a href="#" class="logo">Erick Medina<span>.</span></a>
-            <ul class="nav-links">
-                <li><a href="#about"><i class="fa-solid fa-user fa-sm"></i> Sobre Mí</a></li>
-                <li><a href="#projects"><i class="fa-solid fa-lightbulb fa-sm"></i> Proyectos</a></li>
-                <li><a href="#publications"><i class="fa-solid fa-flask fa-sm"></i> Investigación</a></li>
-                <li><a href="#contributions"><i class="fa-solid fa-star fa-sm"></i> Contribuciones</a></li>
-                <li><a href="#gallery"><i class="fa-solid fa-camera-retro fa-sm"></i> Galería</a></li>
-            </ul>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a href="#inicio" class="brand">Erick Medina</a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+            <nav id="menu" class="site-nav" aria-label="Secciones">
+                <ul>
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#experiencia">Experiencia</a></li>
+                    <li><a href="#publicaciones">Publicaciones</a></li>
+                    <li><a href="#contribuciones">Contribuciones</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="hero" class="hero">
-            <div class="hero-content fade-in-up">
-                <h2 class="greeting">Hola, soy</h2>
-                <h1 class="name">Erick Medina</h1>
-                <h3 class="title">Doctorando en Psicología | Investigador | Académico</h3>
-                <p class="summary">
-                    Doctorado en Psicología y Salud por la UNAM, especializado en investigación clínica, terapia cognitivo-conductual y psicogerontología. Mi pasión: convertir la evidencia científica en herramientas prácticas que mejoren la salud mental y física de personas, especialmente adultos mayores.
-                </p>
-                <div class="cta-buttons">
-                    <a href="#projects" class="btn btn-primary">Ver Proyectos Actuales</a>
-                    <div style="display: flex; gap: 1rem; margin-top: 1rem; align-items: center;">
-                        <a href="https://www.researchgate.net/profile/Erick-Alberto-Jimenez?ev=hdr_xprf" target="_blank"
-                            style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M19.586 0c-.218 0-.435.023-.673.076l-10.46 2.438L8.27 2.56C3.89 3.65 0 6.643 0 11.235c0 5.484 4.148 10.323 10.231 10.323 5.46 0 9.872-3.805 10.44-8.795l.044-.383C22.68 11.08 24 8.653 24 6.07c0-3.805-3.024-6.07-4.414-6.07zm-4.717 18.067c-3.141 0-5.717-1.423-5.717-3.69 0-2.268 2.576-3.693 5.717-3.693 3.14 0 5.716 1.425 5.716 3.693 0 2.267-2.576 3.69-5.716 3.69zm5.532-8.312c-.544 1.156-1.558 2.1-2.906 2.65-.935.385-2.022.6-3.155.6-2.19 0-4.14-.8-5.328-2.115-.933-1.034-1.464-2.433-1.464-3.923 0-1.874.793-3.623 2.222-4.912l.144-.13c.094-.085.19-.168.287-.247l.487-.394.02-.016 4.904-1.144c1.192 1.053 1.933 2.52 1.933 4.137 0 1.258-.456 2.404-1.218 3.25l-.262.292-.518.57-1.107 1.215-.417.46-.226.25c-.206.225-.262.535-.145.814.116.277.382.46.684.46h2.868c1.396 0 2.527-1.134 2.527-2.527v-.206c.003-.598-.19-1.16-.547-1.61z" />
-                            </svg>
-                            ResearchGate
-                        </a>
-                        <a href="https://x.com/erick_miaw" target="_blank"
-                            style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                            </svg>
-                            Twitter/X
-                        </a>
-                        <a href="https://orcid.org/0000-0001-8238-3225" target="_blank"
-                            style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">
-                            <i class="fa-brands fa-orcid" style="font-size: 1.25rem;"></i>
-                            ORCID
-                        </a>
+    <main id="contenido">
+
+        <section id="inicio" class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-text">
+                    <p class="eyebrow">Psicología · Gerontología conductual</p>
+                    <h1>Erick Medina</h1>
+                    <p class="lead">Diseño programas conductuales que los cuidadores aplican con personas mayores.</p>
+                    <p>Soy estudiante de doctorado en Psicología y Salud en la UNAM. Trabajo con activación conductual, revisiones sistemáticas y metaanálisis, y colaboro con el Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán en un proyecto financiado para entrenar a cuidadores.</p>
+                    <div class="hero-actions">
+                        <a href="#publicaciones" class="btn">Ver publicaciones</a>
+                        <a href="#contacto" class="text-link">Contacto</a>
                     </div>
+                    <ul class="profile-links" aria-label="Perfiles">
+                        <li><a href="https://orcid.org/0000-0001-8238-3225">ORCID</a></li>
+                        <li><a href="https://www.researchgate.net/profile/Erick-Alberto-Jimenez">ResearchGate</a></li>
+                        <li><a href="https://x.com/erick_miaw">X</a></li>
+                    </ul>
                 </div>
-            </div>
-            <div class="hero-visual fade-in-up" style="transition-delay: 0.2s;">
-                <div class="blob"></div>
+                <figure class="hero-photo">
+                    <img src="img/erick-medina.jpg" width="800" height="845" alt="Erick Medina de pie, con gafete, frente al letrero de un congreso sobre biomarcadores del envejecimiento">
+                </figure>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section id="about" class="section">
-            <h2 class="section-title"><i class="fa-solid fa-address-card"></i> Sobre Mí</h2>
-            <div class="about-grid">
-                <div class="about-text slide-in-left">
-                    <p>Soy un psicólogo en formación constante, dedicado a la investigación clínica y a la docencia. Mi vocación es aprender cada día cómo la evidencia científica se puede convertir en herramientas prácticas para que las personas, especialmente los adultos mayores, vivan una vida de mayor calidad. Para mí, investigar no es un fin en sí mismo, sino un medio para acompañar, entender y contribuir al bienestar integral de quienes nos rodean.</p>
-                    <br>
-                    <p><strong>📚 Formación Académica:</strong></p>
-                    <ul>
-                        <li><strong>Doctorado en Psicología (Psicología y Salud)</strong> - UNAM (2023 – Actualidad)
-                        </li>
-                        <li><strong>Maestría en Psicología (Medicina Conductual)</strong> - FES Iztacala, UNAM (2018 –
-                            2020)</li>
-                        <li><strong>Licenciatura en Psicología</strong> - FES Iztacala, UNAM (2013 – 2017)</li>
-                        <li><strong>Técnico en Sistemas Informáticos</strong> - Fundación Carlos Slim – SEP (2016)</li>
+        <section id="sobre-mi" class="section">
+            <div class="wrap two-col">
+                <div>
+                    <h2>Sobre mí</h2>
+                    <p>Me formé como psicólogo en la FES Iztacala y como especialista en medicina conductual en el servicio de Geriatría del Hospital Juárez de México. Desde entonces investigo cómo convertir la evidencia en intervenciones que puedan aplicar quienes cuidan a personas mayores, dentro y fuera del hospital.</p>
+                    <p>Mi trabajo combina revisiones sistemáticas con GRADE, metaanálisis, validación de instrumentos y ensayos de intervenciones a distancia.</p>
+                    <h3>Áreas de trabajo</h3>
+                    <p class="inline-list">Terapia cognitivo-conductual · Activación conductual · Psicogerontología · Revisiones sistemáticas y metaanálisis · Metodología GRADE · Evaluación psicométrica · Python y SPSS</p>
+                </div>
+                <div>
+                    <h3>Formación</h3>
+                    <ul class="plain-list">
+                        <li><span class="when">2023 – hoy</span> Doctorado en Psicología (Psicología y Salud), UNAM</li>
+                        <li><span class="when">2018 – 2020</span> Maestría en Psicología (Medicina Conductual), FES Iztacala, UNAM</li>
+                        <li><span class="when">2013 – 2017</span> Licenciatura en Psicología, FES Iztacala, UNAM</li>
+                        <li><span class="when">2016</span> Técnico en Sistemas Informáticos, Fundación Carlos Slim y SEP</li>
                     </ul>
-                    <br>
-                    <p><strong>🏆 Membresías:</strong></p>
-                    <ul>
-                        <li><strong>American Psychological Association (APA) - Division 20 (Gerontology)</strong></li>
-                    </ul>
-                </div>
-                <div class="about-skills slide-in-right">
-                    <h3>🎯 Especialidades</h3>
-                    <div class="skills-container">
-                        <span class="skill-tag">Terapia Cognitivo-Conductual</span>
-                        <span class="skill-tag">Psicogerontología</span>
-                        <span class="skill-tag">Revisiones Sistemáticas</span>
-                        <span class="skill-tag">Meta-Análisis</span>
-                        <span class="skill-tag">Metodología GRADE</span>
-                        <span class="skill-tag">Investigación Clínica</span>
-                        <span class="skill-tag">Evaluación Psicométrica</span>
-                        <span class="skill-tag">Python & SPSS</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Current Projects Section -->
-        <section id="projects" class="section dark-alt">
-            <h2 class="section-title"><i class="fa-solid fa-lightbulb"></i> Proyectos de Investigación Actuales</h2>
-            <p style="margin-bottom: 2rem; max-width: 900px; font-size: 1.1rem; color: var(--text-muted);">
-                Actualmente estoy trabajando en cuatro proyectos de investigación que combinan trabajo de campo, análisis de datos y desarrollo de intervenciones.
-            </p>
-
-            <div class="projects-grid">
-                <div class="project-card fade-in-up">
-                    <div class="project-icon">📊</div>
-                    <h3>Revisión Sistemática y Metaanálisis</h3>
-                    <p><strong>Terapia Conductual en Conductas Agresivas en Demencia</strong></p>
-                    <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 1rem;">Análisis exhaustivo de la literatura científica para evaluar la efectividad de intervenciones conductuales en la reducción de conductas agresivas en pacientes con demencia.</p>
-                    <div class="project-status">En desarrollo</div>
-                </div>
-
-                <div class="project-card fade-in-up" style="transition-delay: 0.1s;">
-                    <div class="project-icon">🧠</div>
-                    <h3>Revisión de Alcance</h3>
-                    <p><strong>Salud Cerebral en Adultos Mayores</strong></p>
-                    <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 1rem;">Revisión de alcance que identifica los factores asociados a la salud cerebral en personas adultas mayores, tanto de riesgo como de protección.</p>
-                    <div class="project-status">En desarrollo</div>
-                </div>
-
-                <div class="project-card fade-in-up" style="transition-delay: 0.2s;">
-                    <div class="project-icon">👥</div>
-                    <h3>Protocolo Doctoral</h3>
-                    <p><strong>Activación Conductual con Cuidadores de Adultos Mayores</strong></p>
-                    <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 1rem;">Desarrollo e implementación de un protocolo de enseñanza de terapia de activación conductual dirigido a cuidadores informales para mejorar la calidad de vida de adultos mayores.</p>
-                    <div class="project-status">En ejecución</div>
-                </div>
-
-                <div class="project-card fade-in-up" style="transition-delay: 0.3s;">
-                    <div class="project-icon">🎓</div>
-                    <h3>Proyecto Financiado (DGPIS)</h3>
-                    <p><strong>Entrenamiento de Cuidadores en Activación Conductual</strong></p>
-                    <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 1rem;">Proyecto ganador de financiamiento para entrenar a cuidadores de adultos mayores en técnicas de activación conductual, manejo de contingencias y manejo del estrés. Sede: INCMNSZ.</p>
-                    <div class="project-status">Financiado</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience/Timeline Section -->
-        <section id="experience" class="section">
-            <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Experiencia y Trayectoria</h2>
-            <div class="timeline">
-
-                <div class="timeline-item fade-in-up">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h4>Co-investigador (Grant)</h4>
-                        <span class="timeline-date">Ago. 2025 - Ene. 2026</span>
-                        <h5>Dirección General de Políticas de Investigación en Salud (DGPIS)</h5>
-                        <p>Financiamiento para proyecto de investigación aplicada sobre prioridades del sistema de
-                            salud. Sede: Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán (INCMNSZ).</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item fade-in-up">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h4>Desarrollo de Tecnología en Salud</h4>
-                        <span class="timeline-date">2026</span>
-                        <h5>Registro de Derechos de Autor (INDAUTOR)</h5>
-                        <p>Participación en el diseño y registro oficial de una aplicación tecnológica para facilitar la evaluación y cuidado de la salud clínica.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item fade-in-up">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h4>Revisor por Pares (Peer Reviewer)</h4>
-                        <span class="timeline-date">2023 - Actualidad</span>
-                        <h5>Revistas Científicas Internacionales</h5>
-                        <p>Evaluación de manuscritos en revistas como <em>Gerontology and Geriatric Medicine</em>, <em>MethodsX</em>, <em>Frontiers in Psychiatry</em> y <em>Sage Open Aging</em>.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item fade-in-up">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h4>Co-investigador Activo</h4>
-                        <span class="timeline-date">2025 - Actualidad</span>
-                        <h5>Instituto Nacional de Ciencias Médicas y Nutrición (INCMNSZ)</h5>
-                        <p>Colaboración en programa de entrenamiento remoto para cuidadores en técnicas de activación conductual y manejo del estrés.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item fade-in-up">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h4>Juez Experto y Revisor Académico</h4>
-                        <span class="timeline-date">2025 - 2026</span>
-                        <h5>Instituto Tecnológico de Sonora (ITSON)</h5>
-                        <p>Validación de escalas de medición para proyectos de salud mental en adultos mayores y retroalimentación de tesis de posgrado.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item fade-in-up">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h4>Docente e Instructor</h4>
-                        <span class="timeline-date">2020 - Actualidad</span>
-                        <h5>ITECOC, ONU Mujeres, CAPASI A.C.</h5>
-                        <p>Docencia en talleres sobre intervención en adultos mayores, activación conductual, autocuidado y apoyo emocional.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item fade-in-up">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h4>Ayudante de Investigación</h4>
-                        <span class="timeline-date">2022</span>
-                        <h5>UNAM (FES Iztacala) | Proyecto FORDECYT-PRONACES</h5>
-                        <p>Desarrollo de materiales para intervenciones a través de telepsicología en adultos mayores.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item fade-in-up">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h4>Residente en Medicina Conductual</h4>
-                        <span class="timeline-date">2019 - 2020</span>
-                        <h5>Hospital Juárez de México | Servicio de Geriatría</h5>
-                        <p>Atención clínica a más de 180 pacientes geriátricos. Trabajo directo con familias y especialistas.</p>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Publications Section -->
-        <section id="publications" class="section dark-alt">
-            <h2 class="section-title"><i class="fa-solid fa-book-open"></i> Investigación y Publicaciones</h2>
-            <p style="margin-bottom: 2rem; max-width: 800px; font-size: 1.1rem; color: var(--text-muted);">
-                Selecciona cualquiera de mis investigaciones para leer un resumen en términos sencillos y acceder a la publicación original.
-            </p>
-
-            <div class="cards-grid">
-
-                <div class="card fade-in-up interactive-card" data-file="./EnvejecimientoActivo.pdf"
-                    style="transition-delay: 0.1s;">
-                    <div class="card-content">
-                        <span class="card-category">Conceptualización</span>
-                        <h3 class="card-title">Envejecimiento activo: modelos teóricos</h3>
-                        <p class="card-journal"
-                            style="color: var(--accent-secondary); font-size: 0.85rem; margin-top: 0.5rem;">VERTIENTES, 2018</p>
-                        <div class="card-body" style="display: none;">
-                            <p><strong>Resumen:</strong> Análisis comprehensivo del concepto de envejecimiento activo y modelos teóricos. El envejecimiento no debe verse como declive, sino como oportunidad de salud, participación y seguridad para mejorar calidad de vida.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card fade-in-up interactive-card" data-file="./Behavioral_Activation_Therapy_for_Depression_Led_b.pdf"
-                    style="transition-delay: 0.2s;">
-                    <div class="card-content">
-                        <span class="card-category">Intervención</span>
-                        <h3 class="card-title">Activación Conductual para Depresión</h3>
-                        <p class="card-journal"
-                            style="color: var(--accent-secondary); font-size: 0.85rem; margin-top: 0.5rem;">Gerontology & Geriatric Medicine, 2024</p>
-                        <div class="card-body" style="display: none;">
-                            <p><strong>Resumen:</strong> Estudio que demuestra la efectividad de terapia de activación conductual guiada por personal de salud de primer nivel en adultos mayores con depresión.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card fade-in-up interactive-card" data-file="./Adaptation_and_Validation_of_the_Falls_Efficacy_Sc.pdf"
-                    style="transition-delay: 0.3s;">
-                    <div class="card-content">
-                        <span class="card-category">Psicometría</span>
-                        <h3 class="card-title">Escala de Eficacia en Caídas (FES-I)</h3>
-                        <p class="card-journal"
-                            style="color: var(--accent-secondary); font-size: 0.85rem; margin-top: 0.5rem;">Gerontology & Geriatric Medicine, 2023</p>
-                        <div class="card-body" style="display: none;">
-                            <p><strong>Resumen:</strong> Adaptación y validación del FES-I en población mexicana para medir miedo a caídas en adultos mayores.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card fade-in-up interactive-card" data-file="./CalidaddeVidaenPersonasAdultasMayores.pdf"
-                    style="transition-delay: 0.4s;">
-                    <div class="card-content">
-                        <span class="card-category">Bienestar</span>
-                        <h3 class="card-title">Calidad de Vida y Actividades Diarias</h3>
-                        <p class="card-journal"
-                            style="color: var(--accent-secondary); font-size: 0.85rem; margin-top: 0.5rem;">Psicología y Salud, 2022</p>
-                        <div class="card-body" style="display: none;">
-                            <p><strong>Resumen:</strong> Análisis de la relación entre capacidad funcional y percepción de bienestar en adultos mayores mexicanos.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card fade-in-up interactive-card" data-file="./Psychological_and_Sociodemographic_Variables_Assoc.pdf"
-                    style="transition-delay: 0.5s;">
-                    <div class="card-content">
-                        <span class="card-category">Revisión</span>
-                        <h3 class="card-title">Ansiedad en la Vejez: Factores Asociados</h3>
-                        <p class="card-journal"
-                            style="color: var(--accent-secondary); font-size: 0.85rem; margin-top: 0.5rem;">Geriatrics, 2025</p>
-                        <div class="card-body" style="display: none;">
-                            <p><strong>Resumen:</strong> Revisión de alcance identificando variables demográficas y psicológicas asociadas con ansiedad en adultos mayores.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card fade-in-up interactive-card" data-file="./lagm_25_11_2_035-042.pdf"
-                    style="transition-delay: 0.6s;">
-                    <div class="card-content">
-                        <span class="card-category">Telemedicina</span>
-                        <h3 class="card-title">Fragilidad y Factores Psicosociales</h3>
-                        <p class="card-journal"
-                            style="color: var(--accent-secondary); font-size: 0.85rem; margin-top: 0.5rem;">J Lat Am Geriat Med, 2025</p>
-                        <div class="card-body" style="display: none;">
-                            <p><strong>Resumen:</strong> Estudio piloto sobre factores psicosociales asociados a fragilidad usando herramientas de telemedicina en CDMX.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card fade-in-up interactive-card" data-file="./9309-36975-1-PB.pdf"
-                    style="transition-delay: 0.7s;">
-                    <div class="card-content">
-                        <span class="card-category">COVID-19</span>
-                        <h3 class="card-title">Estrés, Afrontamiento y Resiliencia</h3>
-                        <p class="card-journal"
-                            style="color: var(--accent-secondary); font-size: 0.85rem; margin-top: 0.5rem;">Int. Journal Community Med Public Health, 2022</p>
-                        <div class="card-body" style="display: none;">
-                            <p><strong>Resumen:</strong> Intervención psicológica en línea para mujeres durante COVID-19, demostrando efectividad del apoyo a distancia.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card fade-in-up interactive-card" data-file="./KnowledgeaboutCOVID-19copingandresilience.pdf"
-                    style="transition-delay: 0.8s;">
-                    <div class="card-content">
-                        <span class="card-category">Pandemia</span>
-                        <h3 class="card-title">Conocimiento, Afrontamiento y Estrés</h3>
-                        <p class="card-journal"
-                            style="color: var(--accent-secondary); font-size: 0.85rem; margin-top: 0.5rem;">Interacciones, 2022</p>
-                        <div class="card-body" style="display: none;">
-                            <p><strong>Resumen:</strong> Análisis de cómo el conocimiento sobre crisis de salud afecta estrategias de afrontamiento y resiliencia en mujeres.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card fade-in-up interactive-card" data-file="https://doi.org/10.1016/j.ric.2026.100064"
-                    style="transition-delay: 0.9s;">
-                    <div class="card-content">
-                        <span class="card-category">Metaanálisis</span>
-                        <h3 class="card-title">Depresión en Adultos Mayores Mexicanos</h3>
-                        <p class="card-journal"
-                            style="color: var(--accent-secondary); font-size: 0.85rem; margin-top: 0.5rem;">Revista de Investigación Clínica, 2026</p>
-                        <div class="card-body" style="display: none;">
-                            <p><strong>Resumen:</strong> Revisión sistemática y metaanálisis que reúne los estudios hechos en México para identificar qué factores psicosociales y funcionales se asocian con síntomas depresivos en personas mayores.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card fade-in-up interactive-card" data-file="https://doi.org/10.3390/women6010022"
-                    style="transition-delay: 0.9s;">
-                    <div class="card-content">
-                        <span class="card-category">Telepsicología</span>
-                        <h3 class="card-title">Plataforma Web de Apoyo Psicoemocional</h3>
-                        <p class="card-journal"
-                            style="color: var(--accent-secondary); font-size: 0.85rem; margin-top: 0.5rem;">Women, 2026</p>
-                        <div class="card-body" style="display: none;">
-                            <p><strong>Resumen:</strong> Estudio piloto de una plataforma en línea de apoyo psicoemocional para mujeres afectadas por la pandemia de COVID-19.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="card fade-in-up interactive-card" data-file="./cert_03202602161955220001.pdf"
-                    style="border-color: var(--accent-primary); box-shadow: 0 0 15px rgba(0, 242, 254, 0.1); transition-delay: 0.9s;">
-                    <div class="card-content">
-                        <span class="card-category">Tecnología</span>
-                        <h3 class="card-title">Aplicación Clínica de Evaluación</h3>
-                        <p class="card-journal"
-                            style="color: var(--accent-secondary); font-size: 0.85rem; margin-top: 0.5rem;">Registro INDAUTOR, 2026</p>
-                        <div class="card-body" style="display: none;">
-                            <p><strong>Resumen:</strong> Desarrollo y registro de derechos de autor de aplicación móvil/web para evaluación clínica y seguimiento psicológico.</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Contributions Section -->
-        <section id="contributions" class="section">
-            <h2 class="section-title"><i class="fa-solid fa-star"></i> Contribuciones Académicas</h2>
-            <p style="margin-bottom: 2rem; max-width: 900px; font-size: 1.1rem;">Además de investigación, contribuyo activamente a la comunidad científica y académica en múltiples roles.</p>
-
-            <div class="contributions-grid">
-                <div class="contrib-card fade-in-up">
-                    <h3><i class="fa-solid fa-pen-fancy"></i> Revisión por Pares</h3>
-                    <p>Revisor en múltiples revistas internacionales indexadas en JCR, evaluando trabajos sobre gerontología, psicología clínica y salud mental.</p>
-                    <ul style="font-size: 0.95rem; margin-top: 1rem; color: var(--text-muted);">
-                        <li>• Gerontology & Geriatric Medicine (8 revisiones)</li>
-                        <li>• MethodsX & Frontiers</li>
-                        <li>• Sage Open Aging</li>
-                    </ul>
-                </div>
-
-                <div class="contrib-card fade-in-up" style="transition-delay: 0.1s;">
-                    <h3><i class="fa-solid fa-users"></i> Jurado y Sinodal</h3>
-                    <p>Juez experto en defensa de tesis doctorales. Revisor y sinodal en exámenes de grado de posgrado.</p>
-                    <ul style="font-size: 0.95rem; margin-top: 1rem; color: var(--text-muted);">
-                        <li>• 2+ tesis doctorales evaluadas</li>
-                        <li>• Múltiples coloquios de MIP</li>
-                        <li>• Evaluador en servicio social</li>
-                    </ul>
-                </div>
-
-                <div class="contrib-card fade-in-up" style="transition-delay: 0.2s;">
-                    <h3><i class="fa-solid fa-chalkboard"></i> Docencia</h3>
-                    <p>Instructor en diversos programas de formación en temas de gerontología, activación conductual y salud mental.</p>
-                    <ul style="font-size: 0.95rem; margin-top: 1rem; color: var(--text-muted);">
-                        <li>• Cursos GRADE en metodología</li>
-                        <li>• Talleres ITECOC</li>
-                        <li>• Capacitaciones en cuidado</li>
-                    </ul>
-                </div>
-
-                <div class="contrib-card fade-in-up" style="transition-delay: 0.3s;">
-                    <h3><i class="fa-solid fa-flask"></i> Congresos</h3>
-                    <p>Participante activo en congresos internacionales y nacionales, presentando trabajos de investigación y ponencias.</p>
-                    <ul style="font-size: 0.95rem; margin-top: 1rem; color: var(--text-muted);">
-                        <li>• 13th International Congress Clinical Psychology</li>
-                        <li>• Congresos UNAM Psicología</li>
-                        <li>• Congresos de Gerontología</li>
-                    </ul>
-                </div>
-
-                <div class="contrib-card fade-in-up" style="transition-delay: 0.4s;">
-                    <h3><i class="fa-solid fa-microphone"></i> Conferencias</h3>
-                    <p>Conferencista en eventos académicos y de divulgación sobre temas de salud mental en adultos mayores.</p>
-                    <ul style="font-size: 0.95rem; margin-top: 1rem; color: var(--text-muted);">
-                        <li>• Conferencias institucionales</li>
-                        <li>• Jornadas de Cuidador (INCMNSZ)</li>
-                        <li>• Eventos de divulgación científica</li>
-                    </ul>
-                </div>
-
-                <div class="contrib-card fade-in-up" style="transition-delay: 0.5s;">
-                    <h3><i class="fa-solid fa-certificate"></i> Formación Continua</h3>
-                    <p>Participante en cursos y talleres de actualización en metodología de investigación y buenas prácticas.</p>
-                    <ul style="font-size: 0.95rem; margin-top: 1rem; color: var(--text-muted);">
-                        <li>• Metodología GRADE (OPS)</li>
-                        <li>• Ciencia de Datos (UNAM)</li>
-                        <li>• Ética en Investigación</li>
+                    <h3>Membresía</h3>
+                    <ul class="plain-list">
+                        <li>American Psychological Association, División 20 (Desarrollo adulto y envejecimiento)</li>
                     </ul>
                 </div>
             </div>
         </section>
 
-        <!-- Gallery Section -->
-        <section id="gallery" class="section dark-alt">
-            <h2 class="section-title"><i class="fa-solid fa-images"></i> Galería Profesional</h2>
-            <p style="margin-bottom: 2rem; max-width: 800px; font-size: 1.1rem; color: var(--text-muted);">
-                Fotografías de participaciones en congresos, eventos académicos y trabajo colaborativo.
-            </p>
-            <div class="photo-gallery">
-                <img src="./IMG_0985.jpg" alt="Presentación y desarrollo" class="gallery-img fade-in-up">
-                <img src="./IMG-20240917-WA0017.jpg" alt="Evento académico" class="gallery-img fade-in-up"
-                    style="transition-delay: 0.1s;">
-                <img src="./IMG-20240917-WA0018.jpg" alt="Trabajo colaborativo" class="gallery-img fade-in-up"
-                    style="transition-delay: 0.2s;">
-                <img src="./IMG-20250329-WA0002.jpg" alt="Evento académico" class="gallery-img fade-in-up"
-                    style="transition-delay: 0.3s;">
-                <img src="./IMG-20230216-WA0013.jpg" alt="Evento colaborativo" class="gallery-img fade-in-up"
-                    style="transition-delay: 0.4s;">
-                <img src="./IMG-20250301-WA0003.jpg" alt="Presentación" class="gallery-img fade-in-up"
-                    style="transition-delay: 0.5s;">
-                <img src="./IMG20230817134328.jpg" alt="Conferencia de Psicología" class="gallery-img fade-in-up"
-                    style="transition-delay: 0.6s;">
-                <img src="./IMG_20250226_133901.jpg" alt="Evento de Investigación" class="gallery-img fade-in-up"
-                    style="transition-delay: 0.7s;">
-                <img src="./IMG_20251003_085455_1.jpg" alt="Congreso de Salud" class="gallery-img fade-in-up"
-                    style="transition-delay: 0.8s;">
+        <section id="proyectos" class="section alt">
+            <div class="wrap">
+                <h2>Proyectos en curso</h2>
+                <p class="section-intro">Cuatro proyectos que van de la síntesis de evidencia a la intervención con cuidadores.</p>
+                <div class="project-grid">
+                    <article class="project">
+                        <p class="status">Proyecto financiado · DGPIS</p>
+                        <h3>Entrenamiento de cuidadores en activación conductual</h3>
+                        <p>Entrenamos a cuidadores de personas mayores en activación conductual, manejo de contingencias y manejo del estrés. Sede: Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán.</p>
+                    </article>
+                    <article class="project">
+                        <p class="status">Protocolo doctoral · En ejecución</p>
+                        <h3>Activación conductual enseñada a cuidadores</h3>
+                        <p>Protocolo para enseñar a cuidadores informales a aplicar activación conductual con la persona mayor a su cargo.</p>
+                    </article>
+                    <article class="project">
+                        <p class="status">Revisión sistemática y metaanálisis · En desarrollo</p>
+                        <h3>Terapia conductual y conductas agresivas en demencia</h3>
+                        <p>Evalúa si las intervenciones conductuales reducen las conductas agresivas en personas con demencia.</p>
+                    </article>
+                    <article class="project">
+                        <p class="status">Revisión de alcance · En desarrollo</p>
+                        <h3>Salud cerebral en personas mayores</h3>
+                        <p>Mapea los factores de riesgo y de protección asociados a la salud cerebral en la vejez.</p>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <!-- Article Modal -->
-        <div id="articleModal" class="modal">
-            <div class="modal-content">
-                <span class="close-modal">&times;</span>
-                <span class="modal-category" id="modalCategory"></span>
-                <h2 class="modal-title" id="modalTitle"></h2>
-                <div class="modal-journal" id="modalJournal"></div>
-                <div class="modal-body" id="modalBody"></div>
-                <a href="#" id="modalLink" class="btn btn-primary" target="_blank">Abrir PDF Original</a>
+        <section id="experiencia" class="section">
+            <div class="wrap">
+                <h2>Experiencia</h2>
+                <ol class="cv-list">
+                    <li>
+                        <span class="when">2025 – 2026</span>
+                        <div>
+                            <h3>Coinvestigador, proyecto financiado</h3>
+                            <p class="where">Dirección General de Políticas de Investigación en Salud (DGPIS), con sede en el INCMNSZ</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="when">2025 – hoy</span>
+                        <div>
+                            <h3>Coinvestigador</h3>
+                            <p class="where">Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán</p>
+                            <p>Programa remoto para entrenar a cuidadores en activación conductual y manejo del estrés.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="when">2025 – 2026</span>
+                        <div>
+                            <h3>Juez experto y revisor académico</h3>
+                            <p class="where">Instituto Tecnológico de Sonora (ITSON)</p>
+                            <p>Validación de escalas de salud mental en personas mayores y retroalimentación de tesis de posgrado.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="when">2023 – hoy</span>
+                        <div>
+                            <h3>Revisor por pares</h3>
+                            <p class="where"><em>Gerontology and Geriatric Medicine</em>, <em>MethodsX</em>, <em>Frontiers in Psychiatry</em>, <em>Sage Open Aging</em></p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="when">2022</span>
+                        <div>
+                            <h3>Ayudante de investigación</h3>
+                            <p class="where">FES Iztacala, UNAM · Proyecto FORDECYT-PRONACES</p>
+                            <p>Materiales para intervenciones por telepsicología con personas mayores.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="when">2020 – hoy</span>
+                        <div>
+                            <h3>Docente e instructor</h3>
+                            <p class="where">ITECOC, ONU Mujeres, CAPASI A.C.</p>
+                            <p>Talleres sobre intervención con personas mayores, activación conductual, autocuidado y apoyo emocional.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="when">2019 – 2020</span>
+                        <div>
+                            <h3>Residente en Medicina Conductual</h3>
+                            <p class="where">Hospital Juárez de México · Servicio de Geriatría</p>
+                            <p>Atención clínica a más de 180 pacientes geriátricos y sus familias, con el equipo médico.</p>
+                        </div>
+                    </li>
+                </ol>
             </div>
-        </div>
+        </section>
+
+        <section id="publicaciones" class="section alt">
+            <div class="wrap">
+                <h2>Publicaciones</h2>
+                <p class="section-intro">Artículos del más reciente al más antiguo. Mi nombre aparece en negritas.</p>
+                <ol class="pub-list">
+                    <li>
+                        <p class="pub-meta"><span class="year">2026</span> <em>Revista de Investigación Clínica</em></p>
+                        <p class="pub-title">Revisión sistemática y metaanálisis sobre los factores psicosociales y funcionales asociados a síntomas depresivos en personas mayores en México.</p>
+                        <p class="pub-links"><a href="https://doi.org/10.1016/j.ric.2026.100064">DOI 10.1016/j.ric.2026.100064</a></p>
+                    </li>
+                    <li>
+                        <p class="pub-meta"><span class="year">2026</span> <em>Women</em></p>
+                        <p class="pub-title">Estudio piloto de una plataforma web de apoyo psicoemocional para mujeres afectadas por la pandemia de COVID-19.</p>
+                        <p class="pub-links"><a href="https://doi.org/10.3390/women6010022">DOI 10.3390/women6010022</a></p>
+                    </li>
+                    <li>
+                        <p class="pub-authors">Sotelo-Ojeda, J. E., Acosta-Quiroz, C. O., García-Flores, R., González-Celis Rangel, A. L. M. y <strong>Medina-Jiménez, E. A.</strong></p>
+                        <p class="pub-meta"><span class="year">2025</span> <em>Geriatrics</em>, 10, 83</p>
+                        <p class="pub-title">Psychological and sociodemographic variables associated with increased anxiety and anxiety symptoms in older adults: A scoping review.</p>
+                        <p class="pub-links"><a href="https://doi.org/10.3390/geriatrics10040083">DOI 10.3390/geriatrics10040083</a> · <a href="Psychological_and_Sociodemographic_Variables_Assoc.pdf">PDF</a></p>
+                        <details><summary>Resumen</summary><p>Revisión de alcance de las variables psicológicas y sociodemográficas asociadas con más ansiedad en personas mayores.</p></details>
+                    </li>
+                    <li>
+                        <p class="pub-authors"><strong>Medina-Jiménez, E. A.</strong>, Gutiérrez-Gutiérrez, L. A., Vidrio-López, X., Monsalvo-Salgado, A. y Aguilar-Navarro, S. G.</p>
+                        <p class="pub-meta"><span class="year">2025</span> <em>Journal of Latin American Geriatric Medicine</em>, 11(2), 35–42</p>
+                        <p class="pub-title">Psychosocial factors associated with frailty in older people living in Mexico City with the use of telemedicine: A pilot study.</p>
+                        <p class="pub-links"><a href="https://doi.org/10.24875/LAGM.25000002">DOI 10.24875/LAGM.25000002</a> · <a href="lagm_25_11_2_035-042.pdf">PDF</a></p>
+                        <details><summary>Resumen</summary><p>Estudio piloto, con evaluación por telemedicina, de los factores psicosociales asociados a fragilidad en personas mayores de la Ciudad de México.</p></details>
+                    </li>
+                    <li>
+                        <p class="pub-authors"><strong>Medina-Jiménez, E. A.</strong>, Acosta-Quiroz, C. O., García-Flores, R., Aguilar-Navarro, S. G. y Sotelo-Ojeda, J. E.</p>
+                        <p class="pub-meta"><span class="year">2024</span> <em>Gerontology &amp; Geriatric Medicine</em>, 10</p>
+                        <p class="pub-title">Behavioral activation therapy for depression led by health personnel in older people: A scoping review.</p>
+                        <p class="pub-links"><a href="https://doi.org/10.1177/23337214241300652">DOI 10.1177/23337214241300652</a> · <a href="Behavioral_Activation_Therapy_for_Depression_Led_b.pdf">PDF</a></p>
+                        <details><summary>Resumen</summary><p>Revisión de alcance de la activación conductual para la depresión en personas mayores cuando la aplica personal de salud.</p></details>
+                    </li>
+                    <li>
+                        <p class="pub-authors"><strong>Medina-Jiménez, E. A.</strong>, Acosta-Quiroz, C. O. y García-Flores, R.</p>
+                        <p class="pub-meta"><span class="year">2023</span> <em>Gerontology &amp; Geriatric Medicine</em>, 9</p>
+                        <p class="pub-title">Adaptation and validation of the Falls Efficacy Scale-International (FES-I) in community-dwelling older Mexican adults.</p>
+                        <p class="pub-links"><a href="https://doi.org/10.1177/23337214231208528">DOI 10.1177/23337214231208528</a> · <a href="Adaptation_and_Validation_of_the_Falls_Efficacy_Sc.pdf">PDF</a></p>
+                        <details><summary>Resumen</summary><p>Adaptación y validación de la FES-I para medir el miedo a caer en personas mayores mexicanas que viven en la comunidad.</p></details>
+                    </li>
+                    <li>
+                        <p class="pub-authors">Pérez Ortiz, A., Becerra Gálvez, A. L., Hernández Gálvez, G. A., Estrada Alvarado, M. C. y <strong>Medina Jiménez, E. A.</strong></p>
+                        <p class="pub-meta"><span class="year">2022</span> <em>Psicología y Salud</em>, 32(1), 171–179</p>
+                        <p class="pub-title">Calidad de vida y actividades de la vida diaria en adultos mayores mexicanos.</p>
+                        <p class="pub-links"><a href="https://doi.org/10.25009/pys.v32i1.2723">DOI 10.25009/pys.v32i1.2723</a> · <a href="CalidaddeVidaenPersonasAdultasMayores.pdf">PDF</a></p>
+                        <details><summary>Resumen</summary><p>Relación entre la capacidad para realizar las actividades de la vida diaria y la calidad de vida percibida en personas mayores mexicanas.</p></details>
+                    </li>
+                    <li>
+                        <p class="pub-authors">Becerra Gálvez, A. L., Pérez Ortiz, A., Pérez Bautista, Y. Y., Lugo González, I. V., Franco Moreno, A. G. y <strong>Medina Jiménez, E. A.</strong></p>
+                        <p class="pub-meta"><span class="year">2022</span> <em>Interacciones</em>, 8, e249</p>
+                        <p class="pub-title">Knowledge about COVID-19, coping and resilience in Mexican women: Comparison by stress levels.</p>
+                        <p class="pub-links"><a href="https://doi.org/10.24016/2022.v8.249">DOI 10.24016/2022.v8.249</a> · <a href="KnowledgeaboutCOVID-19copingandresilience.pdf">PDF</a></p>
+                        <details><summary>Resumen</summary><p>Compara el conocimiento sobre COVID-19, el afrontamiento y la resiliencia de mujeres mexicanas según su nivel de estrés.</p></details>
+                    </li>
+                    <li>
+                        <p class="pub-authors">Becerra Gálvez, A. L., Pérez, A., Lugo, I. V., Pérez, Y. Y., Franco, A. G., <strong>Medina, E. A.</strong> y Anguiano, S. A.</p>
+                        <p class="pub-meta"><span class="year">2022</span> <em>International Journal of Community Medicine and Public Health</em>, 9(2), 652–658</p>
+                        <p class="pub-title">Stress, coping and resilience in times of COVID-19: An online psychological intervention for women.</p>
+                        <p class="pub-links"><a href="https://doi.org/10.18203/2394-6040.ijcmph20220223">DOI 10.18203/2394-6040.ijcmph20220223</a> · <a href="9309-36975-1-PB.pdf">PDF</a></p>
+                        <details><summary>Resumen</summary><p>Intervención psicológica en línea para mujeres durante la pandemia y sus efectos en estrés, afrontamiento y resiliencia.</p></details>
+                    </li>
+                    <li>
+                        <p class="pub-authors"><strong>Medina Jiménez, E. A.</strong>, Pérez Ortiz, A. y Becerra Gálvez, A. L.</p>
+                        <p class="pub-meta"><span class="year">2018</span> <em>Vertientes</em>, número especial (memoria in extenso)</p>
+                        <p class="pub-title">Envejecimiento activo: conceptualización y modelos teóricos.</p>
+                        <p class="pub-links"><a href="EnvejecimientoActivo.pdf">PDF</a></p>
+                        <details><summary>Resumen</summary><p>Revisa el concepto de envejecimiento activo y sus modelos teóricos: la vejez como oportunidad de salud, participación y seguridad.</p></details>
+                    </li>
+                </ol>
+
+                <h3 class="subhead">Registro de software</h3>
+                <ul class="pub-list unnumbered">
+                    <li>
+                        <p class="pub-authors">Acosta Quiroz, C. O., Aguilar Navarro, S. G., García Flores, R. y <strong>Medina Jiménez, E. A.</strong></p>
+                        <p class="pub-meta"><span class="year">2026</span> Registro INDAUTOR, rama Programas de computación</p>
+                        <p class="pub-title">CUIDAPPTE: sistema de intervención tecnológica remota de precisión para cuidadores primarios.</p>
+                        <p class="pub-links"><a href="cert_03202602161955220001.pdf">Certificado (PDF)</a></p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contribuciones" class="section">
+            <div class="wrap">
+                <h2>Contribuciones a la comunidad académica</h2>
+                <div class="contrib-grid">
+                    <div>
+                        <h3>Revisión por pares</h3>
+                        <ul class="plain-list">
+                            <li><em>Gerontology &amp; Geriatric Medicine</em> (8 revisiones)</li>
+                            <li><em>MethodsX</em></li>
+                            <li><em>Frontiers in Psychiatry</em></li>
+                            <li><em>Sage Open Aging</em></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Jurado y evaluación</h3>
+                        <ul class="plain-list">
+                            <li>Evaluación de 2 tesis doctorales</li>
+                            <li>Evaluador en servicio social</li>
+                            <li>Juez experto en validación de escalas (ITSON)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Docencia</h3>
+                        <ul class="plain-list">
+                            <li>Cursos sobre metodología GRADE</li>
+                            <li>Talleres en ITECOC</li>
+                            <li>Taller de activación conductual para la depresión en personas mayores</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Congresos y jornadas</h3>
+                        <ul class="plain-list">
+                            <li><a href="13THInternationalCongrressOfClinicalPsychologyXIIICongresoInternacionalyXVIIICongresoNacionaldePsicologaClnica.pdf">XIII Congreso Internacional de Psicología Clínica, libro de resúmenes (PDF)</a></li>
+                            <li>XVIII Congreso de Posgrado en Psicología, UNAM (cartel)</li>
+                            <li>Jornada de Atención al Cuidador Primario, INCMNSZ</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Formación continua</h3>
+                        <ul class="plain-list">
+                            <li>Metodología GRADE (OPS)</li>
+                            <li>Ciencia de datos (UNAM)</li>
+                            <li>Ética en investigación</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="section alt">
+            <div class="wrap">
+                <h2>Galería</h2>
+                <div class="gallery">
+                    <figure>
+                        <img src="img/taller-activacion-conductual.jpg" width="750" height="1000" loading="lazy" alt="Erick Medina imparte una plática frente a una diapositiva titulada Terapia de Activación Conductual para la depresión en personas adultas mayores">
+                        <figcaption>Taller sobre activación conductual para la depresión en personas mayores, 2023.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/cartel-congreso-posgrado.jpg" width="500" height="358" loading="lazy" alt="Erick Medina junto a su cartel sobre activación conductual en el XVIII Congreso de Posgrado en Psicología de la UNAM">
+                        <figcaption>Cartel en el XVIII Congreso de Posgrado en Psicología, UNAM, 2024.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/tlaxcoapan-casa-de-dia.jpg" width="1000" height="753" loading="lazy" alt="Letrero de la Casa de Día de Tlaxcoapan del IAAMEH, mes de septiembre">
+                        <figcaption>Casa de Día de Tlaxcoapan (IAAMEH), Hidalgo, septiembre de 2024.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/tlaxcoapan-mural.jpg" width="1000" height="753" loading="lazy" alt="Erick Medina y otra persona frente a un mural colorido">
+                        <figcaption>Visita a Tlaxcoapan, septiembre de 2024.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/reconocimiento-cu.jpg" width="750" height="1000" loading="lazy" alt="Erick Medina sostiene un diploma frente a la Biblioteca Central de Ciudad Universitaria">
+                        <figcaption>Biblioteca Central, Ciudad Universitaria, UNAM, marzo de 2025.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/incmnsz.jpg" width="750" height="1000" loading="lazy" alt="Escudo del Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán">
+                        <figcaption>Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/retrato-2025.jpg" width="701" height="870" loading="lazy" alt="Retrato de Erick Medina con lentes y gafete">
+                        <figcaption>Evento académico, marzo de 2025.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/escritura.jpg" width="565" height="1000" loading="lazy" alt="Computadora portátil con un documento abierto y un café sobre una mesa">
+                        <figcaption>Escribiendo, 2023.</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/fuera-del-trabajo.jpg" width="750" height="1000" loading="lazy" alt="Un perro con paliacate rojo">
+                        <figcaption>Fuera del trabajo.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section">
+            <div class="wrap contact">
+                <h2>Contacto</h2>
+                <p class="lead">Si te interesa colaborar en investigación con cuidadores o personas mayores, escríbeme.</p>
+                <ul class="contact-list">
+                    <li><span>ORCID</span> <a href="https://orcid.org/0000-0001-8238-3225">0000-0001-8238-3225</a></li>
+                    <li><span>ResearchGate</span> <a href="https://www.researchgate.net/profile/Erick-Alberto-Jimenez">Erick Alberto Medina Jiménez</a></li>
+                    <li><span>X</span> <a href="https://x.com/erick_miaw">@erick_miaw</a></li>
+                </ul>
+            </div>
+        </section>
 
     </main>
 
-    <footer style="text-align: center; padding: 4rem 2rem; background-color: var(--bg-surface);">
-        <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem;">
-            <a href="https://www.researchgate.net/profile/Erick-Alberto-Jimenez?ev=hdr_xprf" target="_blank"
-                style="color: var(--text-muted); transition: color 0.3s ease;">
-                <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                        d="M19.586 0c-.218 0-.435.023-.673.076l-10.46 2.438L8.27 2.56C3.89 3.65 0 6.643 0 11.235c0 5.484 4.148 10.323 10.231 10.323 5.46 0 9.872-3.805 10.44-8.795l.044-.383C22.68 11.08 24 8.653 24 6.07c0-3.805-3.024-6.07-4.414-6.07zm-4.717 18.067c-3.141 0-5.717-1.423-5.717-3.69 0-2.268 2.576-3.693 5.717-3.693 3.14 0 5.716 1.425 5.716 3.693 0 2.267-2.576 3.69-5.716 3.69zm5.532-8.312c-.544 1.156-1.558 2.1-2.906 2.65-.935.385-2.022.6-3.155.6-2.19 0-4.14-.8-5.328-2.115-.933-1.034-1.464-2.433-1.464-3.923 0-1.874.793-3.623 2.222-4.912l.144-.13c.094-.085.19-.168.287-.247l.487-.394.02-.016 4.904-1.144c1.192 1.053 1.933 2.52 1.933 4.137 0 1.258-.456 2.404-1.218 3.25l-.262.292-.518.57-1.107 1.215-.417.46-.226.25c-.206.225-.262.535-.145.814.116.277.382.46.684.46h2.868c1.396 0 2.527-1.134 2.527-2.527v-.206c.003-.598-.19-1.16-.547-1.61z" />
-                </svg>
-            </a>
-            <a href="https://x.com/erick_miaw" target="_blank"
-                style="color: var(--text-muted); transition: color 0.3s ease;">
-                <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                </svg>
-            </a>
-        </div>
-        <p style="margin-bottom: 2rem;">&copy; 2026 Erick Alberto Medina Jiménez. Portafolio Científico.</p>
-        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem;">Doctorando en Psicología | UNAM | Especialización en Investigación Clínica y Psicogerontología</p>
-        <div class="view-counter"
-            style="display: inline-block; padding: 1rem; background: rgba(0,0,0,0.03); border-radius: 12px; border: 1px solid rgba(0,0,0,0.05);">
-            <p
-                style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem; letter-spacing: 1px; text-transform: uppercase;">
-                Visitas al Perfil</p>
-            <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Ferickmiaw.github.io%2Fportafolio-cientifico&count_bg=%23C85A40&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"
-                alt="Contador de visitas">
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p>© 2026 Erick Alberto Medina Jiménez</p>
+            <ul class="profile-links">
+                <li><a href="https://orcid.org/0000-0001-8238-3225">ORCID</a></li>
+                <li><a href="https://www.researchgate.net/profile/Erick-Alberto-Jimenez">ResearchGate</a></li>
+                <li><a href="https://x.com/erick_miaw">X</a></li>
+            </ul>
         </div>
     </footer>
 
