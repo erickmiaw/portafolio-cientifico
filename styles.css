@@ -78,7 +78,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 12px); }
 .profile-links a { color: var(--muted); }
 .profile-links a:hover { color: var(--accent); }
 .hero-photo { margin: 0; }
-.hero-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 4px; }
+.hero-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 55% 50%; border-radius: 4px; }
 
 /* Sections */
 .section { padding: clamp(3rem, 7vw, 5.5rem) 0; border-top: 1px solid var(--rule); }
